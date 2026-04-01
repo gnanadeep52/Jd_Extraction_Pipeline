@@ -1,0 +1,7 @@
+functions-framework==3.*
+google-cloud-firestore==2.*
+google-cloud-pubsub==2.*
+google-cloud-tasks==2.*
+google-cloud-aiplatform>=1.38.0
+vertexai>=1.38.0
+python-dotenv==1.*

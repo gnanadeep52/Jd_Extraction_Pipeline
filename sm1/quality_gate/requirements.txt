@@ -1,0 +1,7 @@
+functions-framework==3.*
+google-cloud-pubsub
+google-cloud-firestore
+google-cloud-storage
+google-cloud-aiplatform
+vertexai
+python-dotenv

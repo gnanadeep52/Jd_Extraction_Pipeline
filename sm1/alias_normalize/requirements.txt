@@ -1,0 +1,4 @@
+# sm1/alias_normalize/requirements.txt
+functions-framework==3.*
+python-dotenv
+google-cloud-pubsub

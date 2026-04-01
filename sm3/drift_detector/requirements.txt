@@ -1,0 +1,6 @@
+functions-framework==3.*
+google-cloud-firestore==2.*
+google-cloud-pubsub==2.*
+numpy>=1.24.0
+scipy>=1.11.0
+python-dotenv==1.*
